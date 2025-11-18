@@ -1,0 +1,52 @@
+.App {
+  min-height: 100vh;
+  background-color: #ece8e1;
+  padding: 20px 0;
+}
+
+h1 {
+  color: #333;
+  font-weight: normal;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 0;
+  box-shadow: none;
+  transition: none;
+  height: 100%;
+  background-color: #fff;
+}
+
+.card:hover {
+  transform: none;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.user-details {
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.user-info {
+  margin-bottom: 0.4rem;
+}
+
+.user-info strong {
+  font-weight: 700;
+  color: #000;
+}
